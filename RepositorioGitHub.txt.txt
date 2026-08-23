@@ -1,0 +1,12 @@
+Servicio Nacional de Aprendizaje – SENA
+
+Evidencia: GA7-220501096-AA2-EV01
+Codificación de módulos del software
+
+Proyecto: DistricastCRUD
+
+Aprendiz:
+Juan Fernando Cometa Valencia
+
+Repositorio GitHub:
+https://github.com/Juancometa/Programa-Git
